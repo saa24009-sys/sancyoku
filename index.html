@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>私たちの青空直売所</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Noto Sans JP', sans-serif; }
+  </style>
+</head>
+<body class="bg-sky-50 text-slate-800 min-h-screen flex flex-col">
+
+  <header class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white shadow-lg sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div>
+        <h1 class="text-2xl md:text-3xl font-black tracking-wider flex items-center gap-2">
+          <span>☀️</span> 私たちの青空直売所
+        </h1>
+        <p class="text-xs text-sky-100 mt-0.5 font-medium">班のみんなで愛情を込めて育てた、自慢の夏野菜</p>
+      </div>
+      <a href="#comments-section" class="bg-white/20 hover:bg-white/30 text-white text-xs md:text-sm font-bold px-4 py-2 rounded-full transition-all border border-white/40">
+        応援掲示板へ
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-8 flex-grow w-full space-y-12">
+
+    <section class="bg-white rounded-3xl p-8 shadow-sm border border-blue-100 text-center relative overflow-hidden">
+      <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-cyan-400 to-blue-600"></div>
+      <span class="text-xs font-bold text-blue-600 bg-blue-50 px-3 py-1 rounded-full uppercase tracking-widest">本日開催</span>
+      <h2 class="text-3xl md:text-4xl font-black text-slate-900 mt-4 mb-3 tracking-tight">
+        もぎたて新鮮！班のこだわり野菜市
+      </h2>
+      <p class="text-blue-700 font-bold text-lg md:text-xl mb-4">「美味しい！」を届けたくて、毎日みんなで大切に育てました。</p>
+      <div class="inline-block bg-amber-400 text-slate-950 text-xs md:text-sm font-black px-4 py-2 rounded-lg shadow-sm">
+        💥 直売所ならではの特別価格！どれもお得で安いです！
+      </div>
+    </section>
+
+    <section id="products">
+      <h3 class="text-2xl font-black text-slate-900 mb-6 flex items-center gap-2 border-b-4 border-blue-500 pb-2">
+        <span class="text-blue-600">🧺</span> 本日のラインナップ
+      </h3>
+      
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+        
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between">
+          <div class="p-6 bg-indigo-50 flex items-center justify-center text-6xl select-none">🍆</div>
+          <div class="p-4 flex-grow flex flex-col justify-between">
+            <div>
+              <h4 class="font-black text-base md:text-lg text-slate-900">中長ナス</h4>
+              <p class="text-xs text-slate-500 mt-1">皮が柔らかく、焼きナスや麻婆茄子に最高！</p>
+            </div>
+            <div class="mt-4 flex items-baseline justify-between pt-2 border-t border-slate-100">
+              <span class="text-xs font-bold bg-blue-100 text-blue-700 px-2 py-0.5 rounded">3本入</span>
+              <span class="text-xl font-black text-blue-600">¥100 <span class="text-[10px] text-slate-400 font-normal">税込み</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between">
+          <div class="p-6 bg-emerald-50 flex items-center justify-center text-6xl select-none">🫛</div>
+          <div class="p-4 flex-grow flex flex-col justify-between">
+            <div>
+              <h4 class="font-black text-base md:text-lg text-slate-900">採れたて枝豆</h4>
+              <p class="text-xs text-slate-500 mt-1">実がプリッと詰まった、夏の王様です。</p>
+            </div>
+            <div class="mt-4 flex items-baseline justify-between pt-2 border-t border-slate-100">
+              <span class="text-xs font-bold bg-blue-100 text-blue-700 px-2 py-0.5 rounded">1束</span>
+              <span class="text-xl font-black text-blue-600">¥120 <span class="text-[10px] text-slate-400 font-normal">税込み</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between">
+          <div class="p-6 bg-green-50 flex items-center justify-center text-6xl select-none">🥒</div>
+          <div class="p-4 flex-grow flex flex-col justify-between">
+            <div>
+              <h4 class="font-black text-base md:text-lg text-slate-900">パリパリきゅうり</h4>
+              <p class="text-xs text-slate-500 mt-1">みずみずしくてトゲが痛いくらい新鮮！</p>
+            </div>
+            <div class="mt-4 flex items-baseline justify-between pt-2 border-t border-slate-100">
+              <span class="text-xs font-bold bg-blue-100 text-blue-700 px-2 py-0.5 rounded">3本入</span>
+              <span class="text-xl font-black text-blue-600">¥100 <span class="text-[10px] text-slate-400 font-normal">税込み</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between">
+          <div class="p-6 bg-red-50 flex items-center justify-center text-6xl select-none">🍅</div>
+          <div class="p-4 flex-grow flex flex-col justify-between">
+            <div>
+              <h4 class="font-black text-base md:text-lg text-slate-900">完熟ミニトマト</h4>
+              <p class="text-xs text-slate-500 mt-1">太陽をたっぷり浴びてフルーツ並みに甘い！</p>
+            </div>
+            <div class="mt-4 flex items-baseline justify-between pt-2 border-t border-slate-100">
+              <span class="text-xs font-bold bg-blue-100 text-blue-700 px-2 py-0.5 rounded">1パック</span>
+              <span class="text-xl font-black text-blue-600">¥150 <span class="text-[10px] text-slate-400 font-normal">税込み</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between">
+          <div class="p-6 bg-teal-50 flex items-center justify-center text-6xl select-none">🍃</div>
+          <div class="p-4 flex-grow flex flex-col justify-between">
+            <div>
+              <h4 class="font-black text-base md:text-lg text-slate-900">香り豊かな大葉</h4>
+              <p class="text-xs text-slate-500 mt-1">薬味にも料理のアクセントにも抜群の香り。</p>
+            </div>
+            <div class="mt-4 flex items-baseline justify-between pt-2 border-t border-slate-100">
+              <span class="text-xs font-bold bg-blue-100 text-blue-700 px-2 py-0.5 rounded">10枚入</span>
+              <span class="text-xl font-black text-blue-600">¥50 <span class="text-[10px] text-slate-400 font-normal">税込み</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between">
+          <div class="p-6 bg-lime-50 flex items-center justify-center text-6xl select-none">🫑</div>
+          <div class="p-4 flex-grow flex flex-col justify-between">
+            <div>
+              <h4 class="font-black text-base md:text-lg text-slate-900">肉厚ピーマン</h4>
+              <p class="text-xs text-slate-500 mt-1">苦みが少なくて食べやすい、ツヤツヤな肉厚仕様。</p>
+            </div>
+            <div class="mt-4 flex items-baseline justify-between pt-2 border-t border-slate-100">
+              <span class="text-xs font-bold bg-blue-100 text-blue-700 px-2 py-0.5 rounded">4個入</span>
+              <span class="text-xl font-black text-blue-600">¥80 <span class="text-[10px] text-slate-400 font-normal">税込み</span></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="comments-section" class="bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-blue-50">
+      <h3 class="text-2xl font-black text-slate-900 mb-2 flex items-center gap-2">
+        <span class="text-blue-600">💬</span> 班のみんなへの応援掲示板
+      </h3>
+      <p class="text-slate-500 text-xs md:text-sm mb-6">「美味しかったよ！」の声や応援メッセージを届けてね！</p>
+
+      <form id="comment-form" class="space-y-4 mb-8 bg-slate-50 p-4 md:p-6 rounded-2xl border border-slate-200">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="md:col-span-1">
+            <label for="user-name" class="block text-xs font-bold text-slate-600 mb-1">お名前</label>
+            <input type="text" id="user-name" required placeholder="ニックネーム" class="w-full px-4 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+          </div>
+          <div class="md:col-span-2">
+            <label for="comment-text" class="block text-xs font-bold text-slate-600 mb-1">メッセージ</label>
+            <input type="text" id="comment-text" required placeholder="「ナスが安くて美味しかったよ！がんばってね！」など" class="w-full px-4 py-2 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm">
+          </div>
+        </div>
+        <button type="submit" id="submit-btn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 rounded-xl shadow transition-colors text-sm flex justify-center items-center">
+          <span>メッセージを届ける</span>
+        </button>
+      </form>
+
+      <div>
+        <h4 class="text-base font-bold text-slate-800 mb-4 flex justify-between items-center border-b pb-2">
+          <span>届いたメッセージ</span>
+          <span id="comment-count" class="text-xs bg-blue-100 text-blue-700 px-2.5 py-1 rounded-full font-bold">読み込み中...</span>
+        </h4>
+        <div id="comments-container" class="space-y-3 max-h-[400px] overflow-y-auto pr-2">
+          <div class="text-center py-6 text-slate-400 text-xs">現在、メッセージを読み込んでいます...</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-slate-900 text-slate-500 text-[11px] py-8 text-center mt-12 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 space-y-1">
+      <p class="font-bold text-slate-400 text-xs">🥬 私たちの青空直売所 プロジェクト</p>
+      <p>&copy; 2026 夏野菜栽培班 All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-app.js";
+    import { getFirestore, collection, addDoc, getDocs, query, orderBy } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore.js";
+
+    // ----------------------------------------------------
+    // 【ここに自分のconfigを貼る】
+    // ----------------------------------------------------
+   const firebaseConfig = {
+   apiKey: "AIzaSyDxedVpQuWJB-lYcC9XEXlUSUFBZTEKvyU",
+   authDomain: "sancyoku-ff8fa.firebaseapp.com",
+   projectId: "sancyoku-ff8fa",
+   storageBucket: "sancyoku-ff8fa.firebasestorage.app",
+   messagingSenderId: "863816572743",
+   appId: "1:863816572743:web:01ce3b570adebc67c43662"
+   };
+    // 初期化
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    // DOM要素
+    const commentForm = document.getElementById('comment-form');
+    const userNameInput = document.getElementById('user-name');
+    const commentTextInput = document.getElementById('comment-text');
+    const commentsContainer = document.getElementById('comments-container');
+    const commentCountElement = document.getElementById('comment-count');
+    const submitBtn = document.getElementById('submit-btn');
+
+    // コメント取得と表示処理 (getDocs + orderBy で新しい順に表示)
+    async function loadComments() {
+      try {
+        const q = query(collection(db, "comments"), orderBy("createdAt", "desc"));
+        const querySnapshot = await getDocs(q);
+        
+        commentsContainer.innerHTML = ''; // クリア
+
+        if (querySnapshot.empty) {
+          commentsContainer.innerHTML = `
+            <div class="text-center py-8 text-slate-400 text-xs">
+              まだメッセージはありません。最初の声を届けてみませんか？
+            </div>`;
+          commentCountElement.textContent = '0件';
+          return;
+        }
+
+        commentCountElement.textContent = `${querySnapshot.size}件のメッセージ`;
+
+        querySnapshot.forEach((doc) => {
+          const data = doc.data();
+
+          // XSS対策：textContentを用いて要素を安全に構築
+          const itemBox = document.createElement('div');
+          itemBox.className = 'bg-slate-50 p-4 rounded-xl border border-slate-200 flex flex-col md:flex-row md:justify-between md:items-center gap-2';
+
+          const contentDiv = document.createElement('div');
+          contentDiv.className = 'space-y-1';
+
+          const nameSpan = document.createElement('span');
+          nameSpan.className = 'font-bold text-xs bg-blue-100 text-blue-800 px-2 py-0.5 rounded-md mr-2';
+          nameSpan.textContent = data.name || '匿名さん';
+
+          const textSpan = document.createElement('span');
+          textSpan.className = 'text-slate-700 text-sm font-medium';
+          textSpan.textContent = data.comment;
+
+          contentDiv.appendChild(nameSpan);
+          contentDiv.appendChild(textSpan);
+
+          // 投稿日時表示
+          const timeSpan = document.createElement('span');
+          timeSpan.className = 'text-[10px] text-slate-400 shrink-0 font-mono';
+          
+          if (data.createdAt) {
+            const date = data.createdAt.toDate ? data.createdAt.toDate() : new Date(data.createdAt);
+            timeSpan.textContent = `${date.getMonth()+1}/${date.getDate()} ${String(date.getHours()).padStart(2,'0')}:${String(date.getMinutes()).padStart(2,'0')}`;
+          } else {
+            timeSpan.textContent = '-';
+          }
+
+          itemBox.appendChild(contentDiv);
+          itemBox.appendChild(timeSpan);
+          commentsContainer.appendChild(itemBox);
+        });
+
+      } catch (error) {
+        console.error("読み込みエラー:", error);
+        commentsContainer.innerHTML = '<div class="text-center py-6 text-red-500 text-xs">読み込みに失敗しました。Configやセキュリティルールを確認してください。</div>';
+      }
+    }
+
+    // ページ読み込み時に実行
+    loadComments();
+
+    // フォーム送信処理 (addDoc で保存後に再読み込み)
+    commentForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const name = userNameInput.value.trim() || '匿名さん';
+      const comment = commentTextInput.value.trim();
+
+      if (!comment) return;
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = '送信中...';
+
+      try {
+        await addDoc(collection(db, "comments"), {
+          name: name,
+          comment: comment,
+          createdAt: new Date()
+        });
+
+        // フォームのリセットと一覧の更新
+        commentTextInput.value = '';
+        userNameInput.value = '';
+        await loadComments();
+      } catch (error) {
+        console.error("送信エラー:", error);
+        alert("投稿に失敗しました。");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'メッセージを届ける';
+      }
+    });
+  </script>
+</body>
+</html>
